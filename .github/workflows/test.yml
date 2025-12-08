@@ -92,7 +92,7 @@ jobs:
     if: ${{ contains('["merge_group", "workflow_dispatch"]', github.event_name) }}
     needs:
       - docker-build-local
-    uses: agglayer/e2e/.github/workflows/cdk-e2e.yml@c6542462b631e97fe7d85d61d5e9c68a24ffaab6 # jhilliard/else-case
+    uses: agglayer/e2e/.github/workflows/cdk-e2e.yml@152bd71744b28c70c081276c84c54e33fb847103 # jhilliard/else-case
     secrets: inherit
     with:
       test-name: agglayer-bridging
